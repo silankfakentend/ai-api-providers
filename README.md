@@ -1,10 +1,16 @@
 <p align="center">
-  <img src="assets/readme-hero.png" alt="AI API Providers" width="100%">
+  <img src="assets/readme-hero-v2.png" alt="CCNavX — Navigation for Affordable AI API Providers" width="100%">
 </p>
 
-# AI API Providers
+<h1 align="center">AI API Providers</h1>
 
-[简体中文](README.zh-CN.md) | Full directory: [CCNavX AI API Directory](https://ccnavx.com/directory/ai-api-directory)
+<p align="center">
+  <a href="README.md">🇺🇸 English</a> | <a href="README.zh-CN.md">🇨🇳 简体中文</a> | <a href="https://ccnavx.com/ru">🇷🇺 Русский</a> | <a href="https://ccnavx.com/ja">🇯🇵 日本語</a> | <a href="https://ccnavx.com/ko">🇰🇷 한국어</a>
+</p>
+
+<p align="center">
+  Full directory: <a href="https://ccnavx.com/directory/ai-api-directory">CCNavX AI API Directory</a> | <a href="https://ccnavx.com/ad-channels">🔥 API operators: Find promotion channels 🔥</a>
+</p>
 
 A curated list of AI API providers, OpenAI-compatible API gateways, Anthropic-compatible API relays, Claude Code API services, Codex API providers, and model aggregation platforms.
 
@@ -19,28 +25,32 @@ This list focuses on practical provider facts: supported model families, public 
 
 ## Provider List
 
-| Provider | Pricing | Minimum top-up | Payment methods |
-| --- | --- | --- | --- |
-| [Ai Go Code](https://ccnavx.com/sites/aigocode) | Public | CNY 5 | WeChat, Alipay, Visa, Mastercard, Amex |
-| [AnPin AI](https://ccnavx.com/sites/anpin) | Public | USD 1 | Alipay, WeChat |
-| [APIKey](https://ccnavx.com/sites/apikey) | Public | CNY 30 | WeChat, Alipay, USDT |
-| [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | USD 1 | Alipay |
-| [CCSub](https://ccnavx.com/sites/ccsub) | Public | CNY 20 | WeChat, Alipay, USDT |
-| [DDS Hub](https://ccnavx.com/sites/ddshub) | Public | CNY 10 | Alipay, WeChat |
-| [DeepKey](https://ccnavx.com/sites/deepkey) | Public | CNY 5 | Alipay, WeChat |
-| [DiscountedTokens](https://discountedtokens.com) | Public | USD 5 | Stripe, USDT, USDC |
-| [DMXAPI](https://ccnavx.com/sites/dmxapi) | Public | CNY 1 | WeChat, Alipay |
-| [FK Claude](https://ccnavx.com/sites/fkclaude) | Public | CNY 10 | Alipay |
-| [FoxCode](https://ccnavx.com/sites/foxcode) | Public | CNY 35 | Alipay |
-| [Jeniya](https://ccnavx.com/sites/jeniya) | Public | CNY 1 | WeChat, Alipay, USDC, USDT |
-| [kukuai](https://ccnavx.com/sites/kukuai) | Public | CNY 6.8 | Alipay, Stripe, USDT, USDC |
-| [LinkAGI](https://api.linktoagi.com/) | Public | CNY 1 | WeChat, Alipay |
-| [LLM API](https://ccnavx.com/sites/llmapi) | Public | CNY 0.2 | Alipay, PayPal, USDT |
-| [Magic Token](https://ccnavx.com/sites/magicapi) | Public | USD 50 | Alipay |
-| [ModelRush](https://modelrush.ai/) | [Public, prepaid usage credits](https://modelrush.ai/pricing) | Not listed | Not listed |
-| [Poixe AI](https://ccnavx.com/sites/poixeai) | Public | USD 5 | Alipay, WeChat, Visa, Mastercard, Amex |
-| [Shannon API](https://shannonapi.xyz/) | Public (usage-based billing; model marketplace lists prices) | Not listed | Not listed |
-| [YonShoreAPI](https://api.yonshore.com) | [Public per-model pricing](https://api.yonshore.com/api/pricing) | [CNY 1 via WeChat; USDT orders start at 1 site credit](https://api.yonshore.com/about#minimum) | WeChat, USDT (TRC20; operator-reported) |
+| Provider | Pricing | Minimum top-up | Payment methods | Referral commission |
+| --- | --- | --- | --- | --- |
+| [Ai Go Code](https://ccnavx.com/sites/aigocode) | Public | ¥5 | WeChat, Alipay, Visa, Mastercard, Amex | - |
+| [APIKey](https://ccnavx.com/sites/apikey) | Public | ¥30 | WeChat, Alipay, USDT | - |
+| [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | $1 | Alipay | - |
+| [CCSub](https://ccnavx.com/sites/ccsub) | Public | ¥20 | WeChat, Alipay, USDT | - |
+| [COCO API](https://cocoapi.top/) | - | - | - | - |
+| [Code By AI](https://www.codebyai.net) | [Public](https://www.codebyai.net/pricing) | $3 | - | - |
+| [DDS Hub](https://ccnavx.com/sites/ddshub) | Public | ¥10 | Alipay, WeChat | - |
+| [DeepKey](https://ccnavx.com/sites/deepkey) | Public | ¥5 | Alipay, WeChat | - |
+| [DiscountedTokens](https://discountedtokens.com) | Public | $5 | Stripe, USDT, USDC | - |
+| [DMXAPI](https://ccnavx.com/sites/dmxapi) | Public | ¥1 | WeChat, Alipay | - |
+| [FK Claude](https://ccnavx.com/sites/fkclaude) | Public | ¥10 | Alipay | - |
+| [FoxCode](https://ccnavx.com/sites/foxcode) | Public | ¥35 | Alipay | - |
+| [IteraCompute](https://iteracompute.com/) | [Public](https://iteracompute.com/pricing/) | - | [WeChat Pay, PayPal (8% service fee)](https://iteracompute.com/terms.html) | - |
+| [kukuai](https://ccnavx.com/sites/kukuai) | Public | ¥6.8 | Alipay, Stripe, USDT, USDC | - |
+| [LinkAGI](https://api.linktoagi.com/) | [Public](https://api.linktoagi.com/pricing) | ¥1 | WeChat, Alipay | - |
+| [LLM API](https://ccnavx.com/sites/llmapi) | Public | ¥0.2 | Alipay, PayPal, USDT | - |
+| [Magic Token](https://ccnavx.com/sites/magicapi) | Public | $50 | Alipay | - |
+| [ModelRush](https://modelrush.ai/) | [Public](https://modelrush.ai/pricing) | - | - | - |
+| [Poixe AI](https://ccnavx.com/sites/poixeai) | Public | $5 | Alipay, WeChat, Visa, Mastercard, Amex | - |
+| [Quanzil API](https://ccnavx.com/sites/jeniya) | Public | ¥1 | WeChat, Alipay, USDC, USDT | - |
+| [Shannon API](https://shannonapi.xyz/) | Public | - | - | - |
+| [Teapot Router](https://teapotrouter.com) | [Public](https://teapotrouter.com/api/pricing) | $3 | Creem (credit card) | - |
+| [Twinkle Model](https://big-model.smart-agi.com) | [Public](https://big-model.smart-agi.com/model-plaza) | ¥1 | Alipay, WeChat (backup) | - |
+| [YonShoreAPI](https://api.yonshore.com) | [Public](https://api.yonshore.com/api/pricing) | WeChat: ¥1; USDT: 1 credit | WeChat, USDT (TRC20) | - |
 
 ## How Providers Are Evaluated
 
@@ -50,14 +60,12 @@ This repository is a curated index, not a paid ranking. A provider may be listed
 - Supported model families or compatible API formats.
 - Public pricing page, model marketplace, top-up page, or login-visible billing evidence.
 - Payment methods, minimum top-up, subscription plan, or trial-credit information.
+- Referral commission rate (optional, not required).
 - Contact channels, support community, official social account, domain, or certificate verification notes.
 
-For deeper notes, screenshots, pricing context, and multilingual profiles, use the full CCNavX directory:
+## Advertising Channels for API Operators
 
-- [AI API Directory](https://ccnavx.com/directory/ai-api-directory)
-- [OpenAI API Proxy Comparison](https://ccnavx.com/compare/openai-api-proxy)
-- [Claude API Proxy Comparison](https://ccnavx.com/compare/claude-api-proxy)
-- [Cheap OpenAI API Providers](https://ccnavx.com/pricing/cheap-openai-api)
+AI API proxy operators can find third-party advertising and community promotion opportunities on [CCNavX Advertising Channels](https://ccnavx.com/ad-channels).
 
 ## Contributing
 
