@@ -47,6 +47,7 @@
 | [ModelRush](https://modelrush.ai/) | [公开](https://modelrush.ai/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | 公开 | $5 | 支付宝、微信、Visa、Mastercard、Amex | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | 公开 | ¥1 | 微信、支付宝、USDC、USDT | - |
+| [Redapi](https://ccnavx.com/zh/sites/redapi) | 需登录 | - | 支付宝 | - |
 | [Teapot Router](https://teapotrouter.com) | [公开](https://teapotrouter.com/api/pricing) | $3 | Creem（信用卡） | - |
 | [Twinkle Model](https://big-model.smart-agi.com) | [公开](https://big-model.smart-agi.com/model-plaza) | ¥1 | 支付宝、微信（备用充值） | - |
 | [YonShoreAPI](https://api.yonshore.com) | [公开](https://api.yonshore.com/api/pricing) | 微信 ¥1；USDT：1 额度起 | 微信、USDT（TRC20） | - |
