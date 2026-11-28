@@ -29,6 +29,7 @@ This list focuses on practical provider facts: supported model families, public 
 | --- | --- | --- | --- | --- |
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | Public | ¥5 | WeChat, Alipay, Visa, Mastercard, Amex | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | Public | ¥30 | WeChat, Alipay, USDT | - |
+| [北洛API](https://beiluoxi.xyz/) | [Public](https://beiluoxi.xyz/api/provider/pricing) | - | - | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | $1 | Alipay | - |
 | [CCSub](https://ccnavx.com/sites/ccsub) | Public | ¥20 | WeChat, Alipay, USDT | - |
 | [COCO API](https://cocoapi.top/) | - | - | - | - |
