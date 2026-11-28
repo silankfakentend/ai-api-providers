@@ -29,6 +29,7 @@
 | --- | --- | --- | --- | --- |
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | 公开 | ¥5 | 微信、支付宝、Visa、Mastercard、Amex | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | 公开 | ¥30 | 微信、支付宝、USDT | - |
+| [北洛API](https://beiluoxi.xyz/) | [公开](https://beiluoxi.xyz/api/provider/pricing) | - | - | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | 需登录 | $1 | 支付宝 | - |
 | [CCSub](https://ccnavx.com/sites/ccsub) | 公开 | ¥20 | 微信、支付宝、USDT | - |
 | [COCO API](https://cocoapi.top/) | - | - | - | - |
