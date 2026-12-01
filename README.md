@@ -47,6 +47,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [Magic Token](https://ccnavx.com/sites/magicapi) | Public | $50 | Alipay | - |
 | [ModelRush](https://modelrush.ai/) | [Public](https://modelrush.ai/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | Public | $5 | Alipay, WeChat, Visa, Mastercard, Amex | - |
+| [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | [Visa, Mastercard, Apple Pay, Google Pay](https://qoraapi.com/llms.txt) | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | Public | ¥1 | WeChat, Alipay, USDC, USDT | - |
 | [Redapi](https://ccnavx.com/sites/redapi) | Login required | - | Alipay | - |
 | [Shannon API](https://shannonapi.xyz/) | Public | - | - | - |
