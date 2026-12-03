@@ -27,6 +27,7 @@
 
 | 服务商 | 价格 | 最低充值 | 支付方式 | 邀请返佣 |
 | --- | --- | --- | --- | --- |
+| [11book](https://11book.ai/) | [公开](https://11book.ai/pricing) | - | - | - |
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | 公开 | ¥5 | 微信、支付宝、Visa、Mastercard、Amex | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | 公开 | ¥30 | 微信、支付宝、USDT | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | 需登录 | $1 | 支付宝 | - |
