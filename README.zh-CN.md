@@ -30,6 +30,7 @@
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | 公开 | ¥5 | 微信、支付宝、Visa、Mastercard、Amex | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | 公开 | ¥30 | 微信、支付宝、USDT | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | 需登录 | $1 | 支付宝 | - |
+| [Brocoding](https://brocod.ing/) | [公开](https://brocod.ing/models) | $5 | 微信、支付宝、USDT、SBP、Mir | - |
 | [CCSub](https://ccnavx.com/sites/ccsub) | 公开 | ¥20 | 微信、支付宝、USDT | - |
 | [COCO API](https://cocoapi.top/) | - | - | - | - |
 | [Code By AI](https://www.codebyai.net) | [公开](https://www.codebyai.net/pricing) | $3 | - | - |
