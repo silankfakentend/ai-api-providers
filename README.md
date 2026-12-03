@@ -27,6 +27,7 @@ This list focuses on practical provider facts: supported model families, public 
 
 | Provider | Pricing | Minimum top-up | Payment methods | Referral commission |
 | --- | --- | --- | --- | --- |
+| [11book](https://11book.ai/) | [Public](https://11book.ai/pricing) | - | - | - |
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | Public | ¥5 | WeChat, Alipay, Visa, Mastercard, Amex | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | Public | ¥30 | WeChat, Alipay, USDT | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | $1 | Alipay | - |
