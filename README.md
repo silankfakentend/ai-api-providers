@@ -32,7 +32,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | $1 | Alipay | - |
 | [Brocoding](https://brocod.ing/) | [Public](https://brocod.ing/models) | $5 | WeChat, Alipay, USDT, SBP, Mir | - |
 | [CCSub](https://ccnavx.com/sites/ccsub) | Public | ¥20 | WeChat, Alipay, USDT | - |
-| [COCO API](https://cocoapi.top/) | - | - | - | - |
+| [COCO API](https://cocoapi.top/) | [Public](https://cocoapi.top/pricing) | ¥10 | WeChat, Alipay | - |
 | [Code By AI](https://www.codebyai.net) | [Public](https://www.codebyai.net/pricing) | $3 | - | - |
 | [DDS Hub](https://ccnavx.com/sites/ddshub) | Public | ¥10 | Alipay, WeChat | - |
 | [DeepKey](https://ccnavx.com/sites/deepkey) | Public | ¥5 | Alipay, WeChat | - |
@@ -45,12 +45,10 @@ This list focuses on practical provider facts: supported model families, public 
 | [LinkAGI](https://api.linktoagi.com/) | [Public](https://api.linktoagi.com/pricing) | ¥1 | WeChat, Alipay | - |
 | [LLM API](https://ccnavx.com/sites/llmapi) | Public | ¥0.2 | Alipay, PayPal, USDT | - |
 | [Magic Token](https://ccnavx.com/sites/magicapi) | Public | $50 | Alipay | - |
-| [ModelRush](https://modelrush.ai/) | [Public](https://modelrush.ai/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | Public | $5 | Alipay, WeChat, Visa, Mastercard, Amex | - |
 | [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | Public | ¥1 | WeChat, Alipay, USDC, USDT | - |
 | [Redapi](https://ccnavx.com/sites/redapi) | Login required | - | Alipay | - |
-| [Shannon API](https://shannonapi.xyz/) | Public | - | - | - |
 | [Teapot Router](https://teapotrouter.com) | [Public](https://teapotrouter.com/api/pricing) | $3 | Creem (credit card) | - |
 | [Twinkle Model](https://big-model.smart-agi.com) | [Public](https://big-model.smart-agi.com/model-plaza) | ¥1 | Alipay, WeChat (backup) | - |
 | [YonShoreAPI](https://api.yonshore.com) | [Public](https://api.yonshore.com/api/pricing) | WeChat: ¥1; USDT: 1 credit | WeChat, USDT (TRC20) | - |

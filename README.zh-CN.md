@@ -32,7 +32,7 @@
 | [BMCCA](https://ccnavx.com/sites/bmcca) | 需登录 | $1 | 支付宝 | - |
 | [Brocoding](https://brocod.ing/) | [公开](https://brocod.ing/models) | $5 | 微信、支付宝、USDT、SBP、Mir | - |
 | [CCSub](https://ccnavx.com/sites/ccsub) | 公开 | ¥20 | 微信、支付宝、USDT | - |
-| [COCO API](https://cocoapi.top/) | - | - | - | - |
+| [COCO API](https://cocoapi.top/) | [公开](https://cocoapi.top/pricing) | ¥10 | 微信、支付宝 | - |
 | [Code By AI](https://www.codebyai.net) | [公开](https://www.codebyai.net/pricing) | $3 | - | - |
 | [DDS Hub](https://ccnavx.com/sites/ddshub) | 公开 | ¥10 | 支付宝、微信 | - |
 | [DeepKey](https://ccnavx.com/sites/deepkey) | 公开 | ¥5 | 支付宝、微信 | - |
@@ -45,7 +45,6 @@
 | [LinkAGI](https://api.linktoagi.com/) | [公开](https://api.linktoagi.com/pricing) | ¥1 | 微信、支付宝 | - |
 | [LLM API](https://ccnavx.com/sites/llmapi) | 公开 | ¥0.2 | 支付宝、PayPal、USDT | - |
 | [Magic Token](https://ccnavx.com/sites/magicapi) | 公开 | $50 | 支付宝 | - |
-| [ModelRush](https://modelrush.ai/) | [公开](https://modelrush.ai/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | 公开 | $5 | 支付宝、微信、Visa、Mastercard、Amex | - |
 | [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | 公开 | ¥1 | 微信、支付宝、USDC、USDT | - |
