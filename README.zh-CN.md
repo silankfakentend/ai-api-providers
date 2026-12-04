@@ -47,7 +47,7 @@
 | [Magic Token](https://ccnavx.com/sites/magicapi) | 公开 | $50 | 支付宝 | - |
 | [ModelRush](https://modelrush.ai/) | [公开](https://modelrush.ai/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | 公开 | $5 | 支付宝、微信、Visa、Mastercard、Amex | - |
-| [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | [Visa, Mastercard, Apple Pay, Google Pay](https://qoraapi.com/llms.txt) | - |
+| [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | 公开 | ¥1 | 微信、支付宝、USDC、USDT | - |
 | [Redapi](https://ccnavx.com/zh/sites/redapi) | 需登录 | - | 支付宝 | - |
 | [Teapot Router](https://teapotrouter.com) | [公开](https://teapotrouter.com/api/pricing) | $3 | Creem（信用卡） | - |
