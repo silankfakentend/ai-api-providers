@@ -40,6 +40,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [DMXAPI](https://ccnavx.com/sites/dmxapi) | Public | ¥1 | WeChat, Alipay | - |
 | [FK Claude](https://ccnavx.com/sites/fkclaude) | Public | ¥10 | Alipay | - |
 | [FoxCode](https://ccnavx.com/sites/foxcode) | Public | ¥35 | Alipay | - |
+| [Impact Relay](https://impact-relay.com/) | [Public](https://impact-relay.com/models) | - | [Visa, Mastercard, Mir, SBP, crypto](https://impact-relay.com/terms) | - |
 | [IteraCompute](https://iteracompute.com/) | [Public](https://iteracompute.com/pricing/) | - | [WeChat Pay, PayPal (8% service fee)](https://iteracompute.com/terms.html) | - |
 | [kukuai](https://ccnavx.com/sites/kukuai) | Public | ¥6.8 | Alipay, Stripe, USDT, USDC | - |
 | [LinkAGI](https://api.linktoagi.com/) | [Public](https://api.linktoagi.com/pricing) | ¥1 | WeChat, Alipay | - |
