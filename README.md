@@ -40,6 +40,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [DMXAPI](https://ccnavx.com/sites/dmxapi) | Public | ¥1 | WeChat, Alipay | - |
 | [FK Claude](https://ccnavx.com/sites/fkclaude) | Public | ¥10 | Alipay | - |
 | [FoxCode](https://ccnavx.com/sites/foxcode) | Public | ¥35 | Alipay | - |
+| [Giky API](https://gikyapi.com/) | [Public, prepaid usage](https://gikyapi.com/pricing/) | - | - | - |
 | [IteraCompute](https://iteracompute.com/) | [Public](https://iteracompute.com/pricing/) | - | [WeChat Pay, PayPal (8% service fee)](https://iteracompute.com/terms.html) | - |
 | [kukuai](https://ccnavx.com/sites/kukuai) | Public | ¥6.8 | Alipay, Stripe, USDT, USDC | - |
 | [LinkAGI](https://api.linktoagi.com/) | [Public](https://api.linktoagi.com/pricing) | ¥1 | WeChat, Alipay | - |
@@ -52,6 +53,8 @@ This list focuses on practical provider facts: supported model families, public 
 | [Teapot Router](https://teapotrouter.com) | [Public](https://teapotrouter.com/api/pricing) | $3 | Creem (credit card) | - |
 | [Twinkle Model](https://big-model.smart-agi.com) | [Public](https://big-model.smart-agi.com/model-plaza) | ¥1 | Alipay, WeChat (backup) | - |
 | [YonShoreAPI](https://api.yonshore.com) | [Public](https://api.yonshore.com/api/pricing) | WeChat: ¥1; USDT: 1 credit | WeChat, USDT (TRC20) | - |
+
+Giky API: Async image and video REST tasks. The application saves the ID returned by POST /v1/tasks and polls GET /v1/tasks/{id}. [API docs](https://gikyapi.com/docs/).
 
 ## How Providers Are Evaluated
 

@@ -40,6 +40,7 @@
 | [DMXAPI](https://ccnavx.com/sites/dmxapi) | 公开 | ¥1 | 微信、支付宝 | - |
 | [FK Claude](https://ccnavx.com/sites/fkclaude) | 公开 | ¥10 | 支付宝 | - |
 | [FoxCode](https://ccnavx.com/sites/foxcode) | 公开 | ¥35 | 支付宝 | - |
+| [Giky API](https://gikyapi.com/) | [公开，预付额度按用量计费](https://gikyapi.com/pricing/) | - | - | - |
 | [IteraCompute](https://iteracompute.com/) | [公开](https://iteracompute.com/pricing/) | - | [微信、PayPal（8% 服务费）](https://iteracompute.com/terms.html) | - |
 | [kukuai](https://ccnavx.com/sites/kukuai) | 公开 | ¥6.8 | 支付宝、Stripe、USDT、USDC | - |
 | [LinkAGI](https://api.linktoagi.com/) | [公开](https://api.linktoagi.com/pricing) | ¥1 | 微信、支付宝 | - |
@@ -52,6 +53,8 @@
 | [Teapot Router](https://teapotrouter.com) | [公开](https://teapotrouter.com/api/pricing) | $3 | Creem（信用卡） | - |
 | [Twinkle Model](https://big-model.smart-agi.com) | [公开](https://big-model.smart-agi.com/model-plaza) | ¥1 | 支付宝、微信（备用充值） | - |
 | [YonShoreAPI](https://api.yonshore.com) | [公开](https://api.yonshore.com/api/pricing) | 微信 ¥1；USDT：1 额度起 | 微信、USDT（TRC20） | - |
+
+Giky API: 图像及视频生成 REST API。应用调用 POST /v1/tasks 提交异步任务后保存任务 ID，再用 GET /v1/tasks/{id} 查询状态。 [API docs](https://gikyapi.com/docs/).
 
 ## 收录标准
 
