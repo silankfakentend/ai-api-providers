@@ -50,7 +50,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | Public | ¥1 | WeChat, Alipay, USDC, USDT | - |
 | [Redapi](https://ccnavx.com/sites/redapi) | Login required | - | Alipay | - |
-| [Teapot Router](https://teapotrouter.com) | [Public](https://teapotrouter.com/api/pricing) | $3 | Creem (credit card) | - |
+| [Teapot Router](https://teapotrouter.com) | [Public](https://teapotrouter.com/pricing) | $3 | Creem (credit card) | - |
 | [Twinkle Model](https://big-model.smart-agi.com) | [Public](https://big-model.smart-agi.com/model-plaza) | ¥1 | Alipay, WeChat (backup) | - |
 | [YonShoreAPI](https://api.yonshore.com) | [Public](https://api.yonshore.com/api/pricing) | WeChat: ¥1; USDT: 1 credit | WeChat, USDT (TRC20) | - |
 
