@@ -46,6 +46,7 @@ This list focuses on practical provider facts: supported model families, public 
 | [LinkAGI](https://api.linktoagi.com/) | [Public](https://api.linktoagi.com/pricing) | ¥1 | WeChat, Alipay | - |
 | [LLM API](https://ccnavx.com/sites/llmapi) | Public | ¥0.2 | Alipay, PayPal, USDT | - |
 | [Magic Token](https://ccnavx.com/sites/magicapi) | Public | $50 | Alipay | - |
+| [MixAI](https://imixai.xyz/) | [Public](https://imixai.xyz/pricing) | - | - | - |
 | [Poixe AI](https://ccnavx.com/sites/poixeai) | Public | $5 | Alipay, WeChat, Visa, Mastercard, Amex | - |
 | [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
 | [Quanzil API](https://ccnavx.com/sites/jeniya) | Public | ¥1 | WeChat, Alipay, USDC, USDT | - |
