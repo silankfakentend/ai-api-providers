@@ -28,6 +28,7 @@ This list focuses on practical provider facts: supported model families, public 
 | Provider | Pricing | Minimum top-up | Payment methods | Referral commission |
 | --- | --- | --- | --- | --- |
 | [Ai Go Code](https://ccnavx.com/sites/aigocode) | Public | ¥5 | WeChat, Alipay, Visa, Mastercard, Amex | - |
+| [ApiClo](https://apiclo.com/) | [Public](https://apiclo.com/pricing.json) | [≈ $1.12](https://apiclo.com/pricing) | - | - |
 | [APIKey](https://ccnavx.com/sites/apikey) | Public | ¥30 | WeChat, Alipay, USDT | - |
 | [BMCCA](https://ccnavx.com/sites/bmcca) | Login required | $1 | Alipay | - |
 | [Brocoding](https://brocod.ing/) | [Public](https://brocod.ing/models) | $5 | WeChat, Alipay, USDT, SBP, Mir | - |
