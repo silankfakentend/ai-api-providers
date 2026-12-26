@@ -16,6 +16,13 @@
 
 本列表重点记录可直接比较的事实：支持的模型家族、价格是否公开、最低充值、支付方式。完整数据由 [CCNavX](https://ccnavx.com/) 维护，CCNavX 是一个面向 AI API 中转站、模型网关和编程 Agent API 服务的导航与对比站。
 
+---
+
+<p align="center" style="font-size:24px;font-weight:700;">⬇️⬇️ 新服务商请投稿到 ⬇️⬇️</p>
+<p align="center" style="font-size:24px;font-weight:700;"><a href="https://github.com/silankfakentend/awesome-ai-relay">➡️➡️ Awesome AI Relay ⬅️⬅️</a></p>
+
+---
+
 ## 收录范围
 
 - 面向 GPT、Codex、图像模型的 OpenAI 兼容 API 服务。
@@ -25,34 +32,41 @@
 
 ## 服务商列表
 
-| 服务商 | 价格 | 最低充值 | 支付方式 | 邀请返佣 |
-| --- | --- | --- | --- | --- |
-| [Ai Go Code](https://ccnavx.com/sites/aigocode) | 公开 | ¥5 | 微信、支付宝、Visa、Mastercard、Amex | - |
-| [APIKey](https://ccnavx.com/sites/apikey) | 公开 | ¥30 | 微信、支付宝、USDT | - |
-| [BMCCA](https://ccnavx.com/sites/bmcca) | 需登录 | $1 | 支付宝 | - |
-| [Brocoding](https://brocod.ing/) | [公开](https://brocod.ing/models) | $5 | 微信、支付宝、USDT、SBP、Mir | - |
-| [CCSub](https://ccnavx.com/sites/ccsub) | 公开 | ¥20 | 微信、支付宝、USDT | - |
-| [COCO API](https://cocoapi.top/) | [公开](https://cocoapi.top/pricing) | ¥10 | 微信、支付宝 | - |
-| [Code By AI](https://www.codebyai.net) | [公开](https://www.codebyai.net/pricing) | $3 | - | - |
-| [DDS Hub](https://ccnavx.com/sites/ddshub) | 公开 | ¥10 | 支付宝、微信 | - |
-| [DeepKey](https://ccnavx.com/sites/deepkey) | 公开 | ¥5 | 支付宝、微信 | - |
-| [DiscountedTokens](https://discountedtokens.com) | 公开 | $5 | Stripe、USDT、USDC | - |
-| [DMXAPI](https://ccnavx.com/sites/dmxapi) | 公开 | ¥1 | 微信、支付宝 | - |
-| [FK Claude](https://ccnavx.com/sites/fkclaude) | 公开 | ¥10 | 支付宝 | - |
-| [FoxCode](https://ccnavx.com/sites/foxcode) | 公开 | ¥35 | 支付宝 | - |
-| [Impact Relay](https://impact-relay.com/) | [公开](https://impact-relay.com/models) | - | Visa、Mastercard、Mir、SBP、加密货币 | - |
-| [IteraCompute](https://iteracompute.com/) | [公开](https://iteracompute.com/pricing/) | - | [微信、PayPal（8% 服务费）](https://iteracompute.com/terms.html) | - |
-| [kukuai](https://ccnavx.com/sites/kukuai) | 公开 | ¥6.8 | 支付宝、Stripe、USDT、USDC | - |
-| [LinkAGI](https://api.linktoagi.com/) | [公开](https://api.linktoagi.com/pricing) | ¥1 | 微信、支付宝 | - |
-| [LLM API](https://ccnavx.com/sites/llmapi) | 公开 | ¥0.2 | 支付宝、PayPal、USDT | - |
-| [Magic Token](https://ccnavx.com/sites/magicapi) | 公开 | $50 | 支付宝 | - |
-| [Poixe AI](https://ccnavx.com/sites/poixeai) | 公开 | $5 | 支付宝、微信、Visa、Mastercard、Amex | - |
-| [Qora API](https://qoraapi.com) | [Public](https://qoraapi.com/pricing) | $50 | Visa, Mastercard, Apple Pay, Google Pay | - |
-| [Quanzil API](https://ccnavx.com/sites/jeniya) | 公开 | ¥1 | 微信、支付宝、USDC、USDT | - |
-| [Redapi](https://ccnavx.com/zh/sites/redapi) | 需登录 | - | 支付宝 | - |
-| [Teapot Router](https://teapotrouter.com) | [公开](https://teapotrouter.com/api/pricing) | $3 | Creem（信用卡） | - |
-| [Twinkle Model](https://big-model.smart-agi.com) | [公开](https://big-model.smart-agi.com/model-plaza) | ¥1 | 支付宝、微信（备用充值） | - |
-| [YonShoreAPI](https://api.yonshore.com) | [公开](https://api.yonshore.com/api/pricing) | 微信 ¥1；USDT：1 额度起 | 微信、USDT（TRC20） | - |
+| 服务商                                           | 价格                                                | 最低充值                                       | 支付方式                                                         | 邀请返佣                        |
+| ------------------------------------------------ | --------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------- | ------------------------------- |
+| [Ai Go Code](https://ccnavx.com/sites/aigocode)  | 公开                                                | ¥5                                             | 微信、支付宝、Visa、Mastercard、Amex                             | -                               |
+| [ApiClo](https://apiclo.com/?lang=zh)            | [公开](https://apiclo.com/pricing?lang=zh)          | [约 $1.12](https://apiclo.com/pricing?lang=zh) | -                                                                | -                               |
+| [APIKey](https://ccnavx.com/sites/apikey)        | 公开                                                | ¥30                                            | 微信、支付宝、USDT                                               | -                               |
+| [BMCCA](https://ccnavx.com/sites/bmcca)          | 需登录                                              | $1                                             | 支付宝                                                           | -                               |
+| [Brocoding](https://brocod.ing/)                 | [公开](https://brocod.ing/models)                   | $5                                             | 微信、支付宝、USDT、SBP、Mir                                     | -                               |
+| [CCSub](https://ccnavx.com/sites/ccsub)          | 公开                                                | ¥20                                            | 微信、支付宝、USDT                                               | -                               |
+| [COCO API](https://cocoapi.top/)                 | [公开](https://cocoapi.top/pricing)                 | ¥10                                            | 微信、支付宝                                                     | -                               |
+| [Code By AI](https://www.codebyai.net)           | [公开](https://www.codebyai.net/pricing)            | $3                                             | -                                                                | -                               |
+| [DDS Hub](https://ccnavx.com/sites/ddshub)       | 公开                                                | ¥10                                            | 支付宝、微信                                                     | -                               |
+| [DeepKey](https://ccnavx.com/sites/deepkey)      | 公开                                                | ¥5                                             | 支付宝、微信                                                     | -                               |
+| [DiscountedTokens](https://discountedtokens.com) | 公开                                                | $5                                             | Stripe、USDT、USDC                                               | -                               |
+| [DMXAPI](https://ccnavx.com/sites/dmxapi)        | 公开                                                | ¥1                                             | 微信、支付宝                                                     | -                               |
+| [FK Claude](https://ccnavx.com/sites/fkclaude)   | 公开                                                | ¥10                                            | 支付宝                                                           | -                               |
+| [水果 AI 中转站](https://www.cscxigua.com/)      | [公开](https://www.cscxigua.com/pricing)            | $1（¥6.8）                                     | 支付宝                                                           | [5%](https://www.cscxigua.com/) |
+| [FoxCode](https://ccnavx.com/sites/foxcode)      | 公开                                                | ¥35                                            | 支付宝                                                           | -                               |
+| [Hopscotch](https://hopscotchlabs.ai/)           | [公开](https://hopscotchlabs.ai/pricing)            | $5                                             | -                                                                | -                               |
+| [iAgent](https://ai.iagent.dev/)                 | [公开](https://ai.iagent.dev/pricing)               | -                                              | -                                                                | -                               |
+| [Impact Relay](https://impact-relay.com/)        | [公开](https://impact-relay.com/models)             | -                                              | Visa、Mastercard、Mir、SBP、加密货币                             | -                               |
+| [IteraCompute](https://iteracompute.com/)        | [公开](https://iteracompute.com/pricing/)           | -                                              | [微信、PayPal（8% 服务费）](https://iteracompute.com/terms.html) | -                               |
+| [kukuai](https://ccnavx.com/sites/kukuai)        | 公开                                                | ¥6.8                                           | 支付宝、Stripe、USDT、USDC                                       | -                               |
+| [LinkAGI](https://api.linktoagi.com/)            | [公开](https://api.linktoagi.com/pricing)           | ¥1                                             | 微信、支付宝                                                     | -                               |
+| [LLM API](https://ccnavx.com/sites/llmapi)       | 公开                                                | ¥0.2                                           | 支付宝、PayPal、USDT                                             | -                               |
+| [Magic Token](https://ccnavx.com/sites/magicapi) | 公开                                                | $50                                            | 支付宝                                                           | -                               |
+| [MixAI](https://imixai.xyz/)                     | [公开](https://imixai.xyz/pricing)                  | -                                              | -                                                                | -                               |
+| [Poixe AI](https://ccnavx.com/sites/poixeai)     | 公开                                                | $5                                             | 支付宝、微信、Visa、Mastercard、Amex                             | -                               |
+| [Qora API](https://qoraapi.com)                  | [Public](https://qoraapi.com/pricing)               | $50                                            | Visa, Mastercard, Apple Pay, Google Pay                          | -                               |
+| [Quanzil API](https://ccnavx.com/sites/jeniya)   | 公开                                                | ¥1                                             | 微信、支付宝、USDC、USDT                                         | -                               |
+| [Redapi](https://ccnavx.com/zh/sites/redapi)     | 需登录                                              | -                                              | 支付宝                                                           | -                               |
+| [ShopAIPro](https://shopaipro.tech/)             | [公开](https://shopaipro.tech/en/codex-ai)          | -                                              | [银行转账、PayOS](https://shopaipro.tech/en/terms)               | -                               |
+| [Teapot Router](https://teapotrouter.com)        | [公开](https://teapotrouter.com/pricing)            | $3                                             | Creem（信用卡）                                                  | -                               |
+| [Twinkle Model](https://big-model.smart-agi.com) | [公开](https://big-model.smart-agi.com/model-plaza) | ¥1                                             | 支付宝、微信（备用充值）                                         | -                               |
+| [伍六七API (Vooqi)](https://vooqi.xyz/)          | [公开](https://vooqi.xyz/model-plaza?embedded=1)    | -                                              | -                                                                | -                               |
+| [YonShoreAPI](https://api.yonshore.com)          | [公开](https://api.yonshore.com/api/pricing)        | 微信 ¥1；USDT：1 额度起                        | 微信、USDT（TRC20）                                              | -                               |
 
 ## 收录标准
 
